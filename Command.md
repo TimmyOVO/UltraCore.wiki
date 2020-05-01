@@ -1,7 +1,7 @@
 # Command
 
 A quick example
-```
+```java
         MainCommandSpec.newBuilder()
                 .addAlias("test")
                 .addAlias("t")
