@@ -1,5 +1,5 @@
 # Setup database
-```
+```java
         try {
             this.databaseManager = DatabaseManager.newBuilder()
                     .withName("onlinereward")
