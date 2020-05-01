@@ -1,7 +1,7 @@
 # Configuration
 
 1.First create a configuration's model class , like this.
-```
+```java
 package com.github.timmyovo.onlinereward;
 
 import lombok.AllArgsConstructor;
@@ -18,11 +18,11 @@ public class GeneralConfiguration {
 
 ```
 2.Create a configuration's model field which in your configuration initialization class.
-```
+```java
     private GeneralConfiguration generalConfiguration;
 ```
 3.Register your configurations with UltraCore
-```
+```java
         new ConfigurationManager(this)
                 .registerConfiguration("generalConfiguration", () -> new GeneralConfiguration(ImmutableBiMap.of(20, Arrays.asList("*kill all"))))
                 .init(getClass(), this)
@@ -30,7 +30,7 @@ public class GeneralConfiguration {
 ```
 
 4.All done,you will get a default configuration like this
-```
+```json
 {
   "commandsMap": {
     "20": [
