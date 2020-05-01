@@ -14,3 +14,4 @@
             return;
         }
 ```
+* Database configuration will auto create for you, if it dose not exists.
